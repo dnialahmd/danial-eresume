@@ -132,16 +132,8 @@
             <h2>Send a Message</h2>
 
             <form id="email-contact-form"
-                  action="https://formsubmit.co/ahmaddanial0406@gmail.com"
+                  action="https://formspree.io/f/xeakljee"
                   method="POST">
-
-                <input type="hidden"
-                       name="_subject"
-                       value="New message from Danial E-Resume">
-
-                <input type="hidden"
-                       name="_template"
-                       value="table">
 
                 <label for="name">Full Name</label>
 
@@ -181,10 +173,13 @@
                     Send Message
                 </button>
 
+                <p id="form-status"
+                   role="status"
+                   aria-live="polite"></p>
+
                 <p>
                     <small>
-                        Your message will be sent to my email
-                        through FormSubmit.
+                        Your message will be sent to my email.
                     </small>
                 </p>
 
